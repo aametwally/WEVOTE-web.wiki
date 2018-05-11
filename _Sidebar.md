@@ -1,7 +1,7 @@
 * [[Home]]
   * [[Introduction|Home#introduction]]
   * [[Publication|Home#publication]]
-  * [[Amazon AMI with a complete setup|Home#amazon-ami-with-a-complete-setup]]
+  * [[Amazon AMI with a complete setup|Home#amazon-ami-with-complete-setup]]
 
 * [[Full Pipeline Use Case]]
   * [[Running WEVOTE-web|Full-Pipeline-Use-Case#running-wevote-web]]

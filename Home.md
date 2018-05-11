@@ -11,6 +11,6 @@ WEVOTE-web is cloud-based framework of the WEVOTE ensemble taxonomic identificat
 
 2. Ahmed A. Metwally, Yang Dai, Patricia W. Finn, and David L. Perkins. "WEVOTE: Weighted Voting Taxonomic Identification Method of Microbial Sequences." PloS one 11, no. 9 (2016): e0163527. [[online](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0163527)]
 
-## Amazon AMI with a complete setup <div id='ami'></div>
+## Amazon AMI with complete setup
 
 A complete setup of the project including the five classification methods (i.e BLASTN, KRAKEN, CLARK, MetaPhlAn, TIPP), is available through Amazon Machine Image (AMI), using a **500 GB EBS** storage. The memory budget of the instance is subject to the intended methods to use. For example, if the methods are used, but KRAKEN and CLARK, an instance with memory of **1 GiB**. Whereas, incorporating KRAKEN and CLARK would require an instance of **80 GiB** memory budget.
