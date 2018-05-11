@@ -1,0 +1,10 @@
+* [[Home]]
+  * [[Introduction|Home#getting-started]]
+  * [[Publication|Home#how-it-works]]
+  * [[Amazon AMI with a complete setup|Home#Amazon AMI with a complete setup]]
+
+* [[Full Pipeline Use Case]]
+  * [[Running WEVOTE-web|Full-Pipeline-Use-Case#Running WEVOTE-web]]
+  * [[Register or Login|Full-Pipeline-Use-Case#Register or Login]]
+  * [[Dataset|Full-Pipeline-Use-Case#Dataset]]
+  * [[Experiment Setup|Full-Pipeline-Use-Case#Experiment Setup]]
